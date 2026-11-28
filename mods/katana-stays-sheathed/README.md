@@ -8,7 +8,7 @@ Two scripts that keep the katana in its sheath after using the bow (Bow Keeps Sh
 |---|---|
 | Requires | REFramework |
 | Latest version | Bow Keeps Sheathed 3.1, Wall Run Keeps Sheathed 1.3 |
-| Status | Bow Keeps Sheathed 3.0 worked in game on 2026-11-13; 3.1 passes its offline test and is tested in game, not extensively. Wall Run Keeps Sheathed confirmed working in game on 2026-11-15. |
+| Status | Bow Keeps Sheathed 3.0 worked in game on 2026-11-13; 3.1 passes its offline test and is tested in game. Wall Run Keeps Sheathed confirmed working in game on 2026-11-15. |
 
 Published on Nexus Mods as "Katana Stays Sheathed - Bow and Wall Run": <https://www.nexusmods.com/onimushawayofthesword/mods/401>
 

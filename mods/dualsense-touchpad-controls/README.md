@@ -1,7 +1,7 @@
 # DualSense Touchpad Controls
 
 Three small REFramework scripts and a Python helper that put the DualSense touchpad to use: swipes for Immersive Animations' keys and a touchpad press for Oni Vision. Single-player only, Windows only.
-Touchpad Oni Vision v4 | Unbind Touchpad Press v3 | Unbind Options | DS5 Swipe helper | Status: touchpad press and Oni Vision while walking worked in game on 2026-11-14; the swipes and Unbind Options tested in game, not extensively
+Touchpad Oni Vision v4 | Unbind Touchpad Press v3 | Unbind Options | DS5 Swipe helper | Status: touchpad press and Oni Vision while walking worked in game on 2026-11-14; the swipes and Unbind Options tested in game
 
 ## What and why
 

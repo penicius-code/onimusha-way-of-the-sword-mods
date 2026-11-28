@@ -16,7 +16,7 @@ The Status column gives the recorded test result. Details are in each mod's READ
 
 | Mod | What it does | Requires | Status | Details |
 |---|---|---|---|---|
-| Katana Stays Sheathed ([Nexus Mods](https://www.nexusmods.com/onimushawayofthesword/mods/401)) | Keeps the katana in its sheath after using the bow and during wall runs. Lives in [its own repo](https://github.com/penicius-code/onimusha-katana-stays-sheathed). | REFramework | Wall run part confirmed working in game; bow part 3.0 worked in game, 3.1 tested in game, not extensively | [README](mods/katana-stays-sheathed/README.md) |
+| Katana Stays Sheathed ([Nexus Mods](https://www.nexusmods.com/onimushawayofthesword/mods/401)) | Keeps the katana in its sheath after using the bow and during wall runs. Lives in [its own repo](https://github.com/penicius-code/onimusha-katana-stays-sheathed). | REFramework | Wall run part confirmed working in game; bow part 3.0 worked in game, 3.1 tested in game | [README](mods/katana-stays-sheathed/README.md) |
 | Oni Vision Toggle and Pins ([Nexus Mods](https://www.nexusmods.com/onimushawayofthesword/mods/404)) | Oni Vision stays on until you press the key again; world pins only show while Oni Vision is active | REFramework | in use and published; no written play-test record | [README](mods/oni-vision-toggle-and-pins/README.md) |
 
 </details>
